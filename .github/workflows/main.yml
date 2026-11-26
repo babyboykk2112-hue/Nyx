@@ -1,4 +1,8 @@
-name: Build NYX
+name: Find project files
+      run: |
+        pwd
+        ls -la
+        find . -maxdepth 5 -type f ( -name "build.gradle" -o -name "settings.gradle" -o -name "gradle.properties" ) -print
 
 on:
   workflow_dispatch:
