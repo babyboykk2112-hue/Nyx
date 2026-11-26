@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "nyx",
+  "version": "${version}",
+  "name": "NYX",
+  "description": "Pretty HUD, card settings menu, FOV slider, sky colours, rainbow enchant glint. Client-side only.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.nyx.NyxClient"]
+  },
+  "mixins": [
+    {
+      "config": "nyx.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": ">=26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
