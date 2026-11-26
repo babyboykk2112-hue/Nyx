@@ -25,7 +25,7 @@ jobs:
           gradle-version: '9.7.1'
 
       - name: Build NYX
-        working-directory: ./NYX
+        working-directory: NYX
         run: gradle build
 
       - name: Upload NYX mod
